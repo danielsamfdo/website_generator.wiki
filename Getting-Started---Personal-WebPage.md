@@ -57,7 +57,9 @@ To generate a single webpage, specify the name of the content file from which yo
 ./generate.sh -a 2 bio_content.txt
 ```
 
- The parameters that can be added are
+
+The configuration in the file "generate.sh" that can be changed are
+
 TITLE_PREFIX="Prof.Arun " 
 
 YOUR CONTENT File Names in the following variables inside the script
