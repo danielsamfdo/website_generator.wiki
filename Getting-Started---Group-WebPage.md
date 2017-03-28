@@ -122,7 +122,8 @@ or
 Then run the following
 
 ```
-python generate_web_pages news
+python generate_web_pages.py news
+chmod +x generate.sh
 ./generate -a 2 news_content_tmp.txt
 ```
 
