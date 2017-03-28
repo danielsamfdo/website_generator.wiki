@@ -126,7 +126,7 @@ Then run the following
 ```
 python generate_web_pages.py news
 
-./generate -a 2 news_content_tmp.txt
+./generate.sh -a 2 news_content_tmp.txt
 ```
 
 You should have your new file in news.html
