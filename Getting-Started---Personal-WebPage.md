@@ -68,16 +68,16 @@ The configuration in the file "generate.sh" that can be changed are
 TITLE_PREFIX="Prof.Arun " 
 
 YOUR CONTENT File Names in the following variables inside the script
-
+```
 STUDENTS_CONTENT="students_content.txt"
 CV_CONTENT="bio_content.txt"
 PUB_CONTENT="publications_content.html"
 RES_CONTENT="research_content.txt"
 ABOUT_CONTENT="about_content.txt"
 CONTACT_CONTENT="contact_content.txt"
+```
 
-
-
+```
 ARRAY=( "about:$ABOUT_CONTENT"
         "research:$RES_CONTENT"
         "publications:$PUB_CONTENT"
@@ -85,9 +85,9 @@ ARRAY=( "about:$ABOUT_CONTENT"
         "students:$STUDENTS_CONTENT"
         "contact:$CONTACT_CONTENT"
       )
-
+```
 YOUR HEADER TAB NAMES
-
+```
 HEADERFILESNAMES=( "about:Home"
         "research:Research"
         "publications:Publications &amp; Projects"
@@ -95,9 +95,10 @@ HEADERFILESNAMES=( "about:Home"
         "students:Students"
         "contact:Contact"
       )
+```
 
 YOUR GENERATED FILE NAMES
-
+```
 HEADERURLS=( "about:index.html"
         "research:research.html"
         "publications:publications.html"
@@ -105,4 +106,4 @@ HEADERURLS=( "about:index.html"
         "students:students.html"
         "contact:contact.html"
       )
-
+```
