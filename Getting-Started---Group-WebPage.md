@@ -106,7 +106,8 @@ Ph D Students, Test DOE, images/placeholder1.jpg, "http://www.testdoe.com"
 
 ```
 python generate_web_pages.py students
-./generate -a 2 students_content.txt
+chmod +x generate.sh
+./generate.sh -a 2 students_content.txt
 ```
 
 You should have your new file in people.html
@@ -124,7 +125,7 @@ Then run the following
 
 ```
 python generate_web_pages.py news
-chmod +x generate.sh
+
 ./generate -a 2 news_content_tmp.txt
 ```
 
