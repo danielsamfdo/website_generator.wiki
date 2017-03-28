@@ -112,12 +112,13 @@ python generate_web_pages.py students
 You should have your new file in people.html
 
 For adding a news content to the group page, add the details in News.txt as in the following example,
+```
 10, 2013, Research dedicated to mobile device security, https://www.security.com
-
+```
 or
-
+```
 10, 2013, Research dedicated to mobile device security, 
-
+```
 
 Then run the following
 
