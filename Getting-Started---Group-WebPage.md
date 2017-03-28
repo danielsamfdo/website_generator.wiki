@@ -100,10 +100,12 @@ HEADERURLS=( "home:index.html"
 
 
 For adding new Students please add the students details in Students.txt file as in the following example
+```
 Ph D Students, Test DOE, images/placeholder1.jpg, "http://www.testdoe.com"
+```
 
 ```
-python generate_webpages students
+python generate_web_pages.py students
 ./generate -a 2 students_content.txt
 ```
 
