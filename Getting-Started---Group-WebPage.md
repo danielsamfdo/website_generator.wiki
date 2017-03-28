@@ -31,8 +31,6 @@ python generate_publications_content.py
 ```
 
 
-
-```
 Follow the instructions above to generate the publications_content.html
 Then copy the file to group_site
 ```
@@ -61,7 +59,7 @@ The configuration in the file "generate.sh" that can be changed are
 TITLE_PREFIX="ANSR " 
 
 YOUR CONTENT File Names in the following variables inside the script
-
+```
 STUDENTS_CONTENT="students_content.txt"
 CV_CONTENT="bio_content.txt"
 PUB_CONTENT="publications_content.html"
@@ -69,7 +67,8 @@ PROJ_CONTENT="projects_content.txt"
 ABOUT_CONTENT="about_content.txt"
 JOB_CONTENT="jobs_content.txt"
 NEWS_CONTENT="news_content_tmp.txt"
-
+```
+```
 ARRAY=( "home:$ABOUT_CONTENT"
         "publications:$PUB_CONTENT"
         "projects:$PROJ_CONTENT"
@@ -77,9 +76,9 @@ ARRAY=( "home:$ABOUT_CONTENT"
         "jobs:$JOB_CONTENT"
         "news:$NEWS_CONTENT"
       )
-
+```
 YOUR HEADER TAB NAMES
-
+```
 HEADERFILESNAMES=( "home:Home"
         "publications:Publications"
         "projects:Projects"
@@ -87,9 +86,9 @@ HEADERFILESNAMES=( "home:Home"
         "jobs:Jobs"
         "news:News"
       )
-
+```
 YOUR GENERATED FILE NAMES
-
+```
 HEADERURLS=( "home:index.html"
         "publications:publications.html"
         "projects:projects.html"
@@ -97,7 +96,7 @@ HEADERURLS=( "home:index.html"
         "jobs:jobs.html"
         "news:news.html"
       )
-
+```
 
 
 For adding new Students please add the students details in Students.txt file as in the following example
