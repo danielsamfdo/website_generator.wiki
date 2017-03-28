@@ -15,7 +15,7 @@ cd website_generator
 
 For updating the publications please go to site_2 directory
 ```
-cd ../site_2
+cd site_2
 chmod +x dblp_pull.sh
 ./dblp_pull.sh
 ```
