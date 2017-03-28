@@ -54,7 +54,7 @@ The function that pulls from Google scholar is save_publications_from_google_sch
 
 To generate entire website
 ```
-./generate.sh -b
+./generate.sh -b 1
 ```
 
 To generate a single webpage, specify the name of the content file from which you want to generate
