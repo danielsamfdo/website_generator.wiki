@@ -47,6 +47,7 @@ generate.sh: This script generates the website either as a whole website or a si
 To generate entire website
 ```
 ./generate.sh -b 1
+# Only the above command will generate a zip file named group_site.zip and place all the reqd files in the zip
 ```
 
 To generate a single webpage, specify the name of the content file from which you want to generate
