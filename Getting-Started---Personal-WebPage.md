@@ -57,6 +57,7 @@ The function that pulls from Google scholar is save_publications_from_google_sch
 To generate entire website
 ```
 ./generate.sh -b 1
+# Only the above command will generate a zip file named personal_site.zip and place all the reqd files in the zip
 ```
 
 To generate a single webpage, specify the name of the content file from which you want to generate
