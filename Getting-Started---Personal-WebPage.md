@@ -29,6 +29,8 @@ To generate the entire website
 
 There are three main scripts:
 
+# To Generate Publications 
+
 1) dblp_pull.sh : Which pulls all the dblp publications from the user profile page of Professor Arun and places them in dplb.bib
 
 ```
