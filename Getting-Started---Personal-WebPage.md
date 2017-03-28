@@ -31,6 +31,11 @@ There are three main scripts:
 
 1) dblp_pull.sh : Which pulls all the dblp publications from the user profile page of Professor Arun and places them in dplb.bib
 
+```
+chmod +x dblp_pull.sh
+./dblp_pull.sh
+```
+
 2) generate_publications_content.py : Inside the above file if you require to do a fresh pull from google scholar and then generate publications contents, do the following
 
 Run 
