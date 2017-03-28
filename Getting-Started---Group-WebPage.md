@@ -10,14 +10,30 @@ Clone the repo
 ```
 git clone https://github.com/danielsamfdo/website_generator.git
 cd website_generator
-cd site2
+
 ```
 
 For updating the publications please go to site_2 directory
 ```
 cd ../site_2
+chmod +x dblp_pull.sh
+./dblp_pull.sh
 ```
-Follow the instructions to generate the publications_content.html
+
+2) generate_publications_content.py : Inside the above file if you require to do a fresh pull from google scholar and then generate publications contents, do the following
+
+Run 
+
+```
+python generate_publications_content.py fetch_gs
+python generate_publications_content.py
+./generate.sh -a 2 publications_content.html
+```
+
+
+
+```
+Follow the instructions above to generate the publications_content.html
 Then copy the file to group_site
 ```
 cp publications_content.html ../group_site/
@@ -32,7 +48,7 @@ generate.sh: This script generates the website either as a whole website or a si
 
 To generate entire website
 ```
-./generate.sh -b
+./generate.sh -b 1
 ```
 
 To generate a single webpage, specify the name of the content file from which you want to generate
