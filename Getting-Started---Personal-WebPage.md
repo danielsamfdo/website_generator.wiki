@@ -41,8 +41,8 @@ chmod +x dblp_pull.sh
 Run 
 
 ```
-python generate_publications.py fetch_gs
-python generate_publications.py
+python generate_publications_content.py fetch_gs
+python generate_publications_content.py
 ./generate.sh -a 2 publications_content.html
 ```
 Pulling from google scholar does take some time to pull, around 1-3 minutes.
