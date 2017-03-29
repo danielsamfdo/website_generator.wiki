@@ -39,7 +39,7 @@ cd ../group_site
 ```
 Then run the generate script as file
 ```
-./generate.sh -a 2 publications_content.html
+./generate.sh -a 2 year_publications.html
 ```
 
 generate.sh: This script generates the website either as a whole website or a single page. The following are the ways to call it are
