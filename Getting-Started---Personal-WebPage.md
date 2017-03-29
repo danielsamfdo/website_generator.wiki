@@ -66,6 +66,22 @@ To generate a single webpage, specify the name of the content file from which yo
 ```
 
 
+
+For adding new Students please add the students details in Students.txt file as in the following example
+```
+Ph D Students, Test DOE, images/placeholder1.jpg, "http://www.testdoe.com"
+```
+
+
+```
+python generate_web_pages.py students
+chmod +x generate.sh
+./generate.sh -a 2 students_content.txt
+```
+
+You should have your new file in students.html
+
+
 The configuration in the file "generate.sh" that can be changed are
 
 TITLE_PREFIX="Prof.Arun " 
