@@ -34,7 +34,7 @@ python generate_publications_content.py
 Follow the instructions above to generate the publications_content.html
 Then copy the file to group_site
 ```
-cp publications_content.html ../group_site/
+cp year_publications.html ../group_site/
 cd ../group_site
 ```
 Then run the generate script as file
