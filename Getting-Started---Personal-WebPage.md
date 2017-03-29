@@ -22,7 +22,7 @@ python generate_publications_content.py
 
 The following generates the actual publication file into publications.html
 ```
-./generate.sh -a 2 publications_content.html
+./generate.sh -a 2 year_publications.html
 ```
 
 To generate the entire website 
