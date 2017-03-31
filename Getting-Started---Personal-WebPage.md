@@ -63,7 +63,7 @@ The function that pulls from Google scholar is save_publications_from_google_sch
 
 To generate a single webpage, specify the name of the content file from which you want to generate
 ```
-./generate.sh -a 2 bio_content.txt
+./generate.sh -a 2 bio_content.html
 ```
 
 
