@@ -10,7 +10,7 @@ Clone the repo
 ```
 git clone https://github.com/danielsamfdo/website_generator.git
 cd website_generator
-cd site2
+cd personal_site
 ```
 
 For generating Publications file do the following
@@ -54,7 +54,8 @@ The function that pulls from Google scholar is save_publications_from_google_sch
 
 3) generate.sh: This script generates the website either as a whole website or a single page. The following are the ways to call it are
 
-To generate entire website
+#To generate entire website
+
 ```
 ./generate.sh -b 1
 # Only the above command will generate a zip file named personal_site.zip and place all the reqd files in the zip
@@ -66,6 +67,7 @@ To generate a single webpage, specify the name of the content file from which yo
 ```
 
 
+# To Generate Students File
 
 For adding new Students please add the students details in Students.txt file as in the following example
 ```
@@ -76,10 +78,46 @@ Ph D Students, Test DOE, images/placeholder1.jpg, "http://www.testdoe.com"
 ```
 python generate_web_pages.py students
 chmod +x generate.sh
-./generate.sh -a 2 students_content.txt
+./generate.sh -a 2 students_content.html
 ```
 
-You should have your new file in students.html
+# To Generate Bio Content File
+
+For adding bio, please add in Bio.txt file 
+```
+Bio
+https://people.cs.umass.edu/~arun/Arun_CV.pdf
+Arun Venkataramani is currently an Associate Professor in the Department of Computer Science at the University of Massachusetts Amherst. He completed his PhD in Computer Sciences at the University of Texas at Austin in 2004 and subsequently joined UMass Amherst by way of a Visiting Faculty appointment at the University of Washington. He received his bachelor's degree in Computer Science and Engineering at IIT Bombay in 1999. His research interests are in networked and distributed systems and his current research focuses on mobile and wireless systems, content distribition, Internet architecture, and network security. He is a recipient of an NSF CAREER award and his work has received several best paper awards at venues including USENIX NSDI and ACM CoNEXT.```
+
+
+```
+python generate_web_pages.py bio
+chmod +x generate.sh
+./generate.sh -a 2 bio_content.html
+```
+
+You should have your new file in bio_content.html
+
+
+# To Generate Home/About Content File
+
+For adding about, please add in About.txt file 
+```
+About
+https://people.cs.umass.edu/~arun/Arun_CV.pdf
+Arun Venkataramani is currently an Associate Professor in the Department of Computer Science at the University of Massachusetts Amherst. He completed his PhD in Computer Sciences at the University of Texas at Austin in 2004 and subsequently joined UMass Amherst by way of a Visiting Faculty appointment at the University of Washington. He received his bachelor's degree in Computer Science and Engineering at IIT Bombay in 1999. His research interests are in networked and distributed systems and his current research focuses on mobile and wireless systems, content distribition, Internet architecture, and network security. He is a recipient of an NSF CAREER award and his work has received several best paper awards at venues including USENIX NSDI and ACM CoNEXT.```
+
+
+```
+python generate_web_pages.py home
+chmod +x generate.sh
+./generate.sh -a 2 about_content.html
+```
+
+You should have your new file in about_content.html
+
+
+
 
 
 The configuration in the file "generate.sh" that can be changed are
