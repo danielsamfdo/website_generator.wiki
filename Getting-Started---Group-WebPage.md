@@ -13,9 +13,9 @@ cd website_generator
 
 ```
 
-For updating the publications please go to site_2 directory
+For updating the publications please go to personal_site directory
 ```
-cd site_2
+cd personal_site
 chmod +x dblp_pull.sh
 ./dblp_pull.sh
 ```
@@ -30,6 +30,7 @@ python generate_publications_content.py
 ./generate.sh -a 2 publications_content.html
 ```
 
+Tests written in the script might fail if there are new entries, please add them in assert_years_entries
 
 Follow the instructions above to generate the publications_content.html
 Then copy the file to group_site
