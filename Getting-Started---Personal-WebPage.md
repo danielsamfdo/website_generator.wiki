@@ -3,6 +3,7 @@ For the personal Website please follow the following instructions
 Install the following 
 ```
 pip install scholarly
+brew install html2text
 ```
 
 Clone the repo
