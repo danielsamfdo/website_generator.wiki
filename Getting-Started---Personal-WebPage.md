@@ -1,10 +1,6 @@
 For the personal Website please follow the following instructions
 
-Install the following 
-```
-pip install scholarly
-brew install html2text
-```
+
 
 Clone the repo
 
@@ -12,6 +8,12 @@ Clone the repo
 git clone https://github.com/danielsamfdo/website_generator.git
 cd website_generator
 cd personal_site
+```
+
+Install the following 
+```
+pip install -r requirements.txt
+brew install html2text
 ```
 
 For generating Publications file do the following
